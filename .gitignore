@@ -7,3 +7,5 @@ nbproject
 .project
 .settings
 vendor/bin
+config.bat
+node_modules
